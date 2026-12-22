@@ -1,0 +1,2356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workbook xmlns:user="http://www.tableausoftware.com/xml/user" original-version="18.1" source-build="2026.3.0 (20263.26.1116.2056)" source-platform="win" version="18.1">
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <datasources>
+    <datasource caption="Annual Wildfire Trends (1992-2015)" inline="true" name="federated.adecc8a2d2b11ee46e0f9960" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="annual_trends" name="hyper.81eba731eb4d1ec58291356a">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/annual_trends.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.81eba731eb4d1ec58291356a" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>FIRE_YEAR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FIRE_YEAR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_YEAR</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_acres</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>median_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>median_acres</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>large_fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[large_fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>large_fire_count</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_containment_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_containment_days]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_containment_days</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9A590DEA58F9DE271070A1A7E71378CA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[FIRE_YEAR]" role="dimension" type="ordinal" caption="Fire Year" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="real" name="[mean_acres]" role="measure" type="quantitative" caption="Mean Acres" />
+      <column datatype="real" name="[median_acres]" role="measure" type="quantitative" caption="Median Acres" />
+      <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+      <column datatype="real" name="[mean_containment_days]" role="measure" type="quantitative" caption="Mean Containment Days" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_9A590DEA58F9DE271070A1A7E71378CA]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_9A590DEA58F9DE271070A1A7E71378CA">
+            <properties context="">
+              <relation connection="hyper.81eba731eb4d1ec58291356a" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="US State Wildfire Summary" inline="true" name="federated.68f10590f9046ce7bbcdb7dd" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="state_summary" name="hyper.4a23f8471c2040f7b181d9af">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/state_summary.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.4a23f8471c2040f7b181d9af" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>STATE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STATE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>STATE</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_acres</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>large_fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[large_fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>large_fire_count</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>lightning_fires</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[lightning_fires]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>lightning_fires</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>arson_fires</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[arson_fires]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>arson_fires</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_containment_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_containment_days]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_containment_days</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_E3AA2D654844454628526B19CFA5AA4A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="real" name="[mean_acres]" role="measure" type="quantitative" caption="Mean Acres" />
+      <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+      <column datatype="integer" name="[lightning_fires]" role="measure" type="quantitative" caption="Lightning Fires" />
+      <column datatype="integer" name="[arson_fires]" role="measure" type="quantitative" caption="Arson Fires" />
+      <column datatype="real" name="[mean_containment_days]" role="measure" type="quantitative" caption="Mean Containment Days" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_E3AA2D654844454628526B19CFA5AA4A]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;United States&quot;" />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_E3AA2D654844454628526B19CFA5AA4A">
+            <properties context="">
+              <relation connection="hyper.4a23f8471c2040f7b181d9af" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="US County Wildfire Hotspots" inline="true" name="federated.f3057999a1e121ba4161307d" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="county_hotspots" name="hyper.0c321961495a430f0e85c5a1">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/county_hotspots.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.0c321961495a430f0e85c5a1" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>STATE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STATE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>STATE</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIPS_CODE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[FIPS_CODE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIPS_CODE</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIPS_NAME</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[FIPS_NAME]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIPS_NAME</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_acres</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>large_fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[large_fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>large_fire_count</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>centroid_lat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[centroid_lat]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>centroid_lat</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>centroid_lon</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[centroid_lon]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>centroid_lon</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+      <column datatype="string" name="[FIPS_CODE]" role="dimension" type="nominal" caption="FIPS Code" />
+      <column datatype="string" name="[FIPS_NAME]" role="dimension" type="nominal" caption="County Name" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="real" name="[mean_acres]" role="measure" type="quantitative" caption="Mean Acres" />
+      <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+      <column datatype="real" name="[centroid_lat]" role="measure" type="quantitative" caption="Centroid Latitude" semantic-role="[Geographical].[Latitude]" aggregation="Avg" />
+      <column datatype="real" name="[centroid_lon]" role="measure" type="quantitative" caption="Centroid Longitude" semantic-role="[Geographical].[Longitude]" aggregation="Avg" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_9AC36ECB714DF2AF2CE74A1B05EC0265]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;United States&quot;" />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_9AC36ECB714DF2AF2CE74A1B05EC0265">
+            <properties context="">
+              <relation connection="hyper.0c321961495a430f0e85c5a1" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="Seasonal, Cause &amp; Ownership Matrix" inline="true" name="federated.a3f50b084812267b049b5626" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="seasonal_cause_matrix" name="hyper.736c9068d1f0a236ec77bd22">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/seasonal_cause_matrix.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.736c9068d1f0a236ec77bd22" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>FIRE_YEAR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FIRE_YEAR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_YEAR</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SEASON</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SEASON]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>SEASON</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>DISCOVERY_MONTH</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[DISCOVERY_MONTH]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>DISCOVERY_MONTH</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>STAT_CAUSE_DESCR</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STAT_CAUSE_DESCR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>STAT_CAUSE_DESCR</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIRE_SIZE_CLASS</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[FIRE_SIZE_CLASS]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_SIZE_CLASS</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>OWNER_DESCR</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OWNER_DESCR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>OWNER_DESCR</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_containment_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_containment_days]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_containment_days</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_C620843F426BB5A9DA8E96A2982F5876]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[FIRE_YEAR]" role="dimension" type="ordinal" caption="Fire Year" />
+      <column datatype="string" name="[SEASON]" role="dimension" type="nominal" caption="Season" />
+      <column datatype="integer" name="[DISCOVERY_MONTH]" role="dimension" type="ordinal" caption="Discovery Month" />
+      <column datatype="string" name="[STAT_CAUSE_DESCR]" role="dimension" type="nominal" caption="Wildfire Cause" />
+      <column datatype="string" name="[FIRE_SIZE_CLASS]" role="dimension" type="nominal" caption="Fire Size Class" />
+      <column datatype="string" name="[OWNER_DESCR]" role="dimension" type="nominal" caption="Land Owner" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="real" name="[mean_containment_days]" role="measure" type="quantitative" caption="Mean Containment Days" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_C620843F426BB5A9DA8E96A2982F5876]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_C620843F426BB5A9DA8E96A2982F5876">
+            <properties context="">
+              <relation connection="hyper.736c9068d1f0a236ec77bd22" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="Reporting Agency Summary" inline="true" name="federated.b7f3e3d95f2b681a8806b91a" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="agency_summary" name="hyper.710f640cbf65b9443de51758">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/agency_summary.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.710f640cbf65b9443de51758" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>SOURCE_SYSTEM_TYPE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SOURCE_SYSTEM_TYPE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>SOURCE_SYSTEM_TYPE</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_881C521CEDE0A3ECC6E4908680662F82]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>NWCG_REPORTING_AGENCY</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[NWCG_REPORTING_AGENCY]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>NWCG_REPORTING_AGENCY</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_881C521CEDE0A3ECC6E4908680662F82]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_881C521CEDE0A3ECC6E4908680662F82]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_881C521CEDE0A3ECC6E4908680662F82]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>large_fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[large_fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>large_fire_count</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_881C521CEDE0A3ECC6E4908680662F82]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[SOURCE_SYSTEM_TYPE]" role="dimension" type="nominal" caption="Source System Type" />
+      <column datatype="string" name="[NWCG_REPORTING_AGENCY]" role="dimension" type="nominal" caption="Reporting Agency" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_881C521CEDE0A3ECC6E4908680662F82]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:SOURCE_SYSTEM_TYPE:nk]" type="palette">
+            <map to="#4e79a7">
+              <bucket>"FED"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"NONFED"</bucket>
+            </map>
+            <map to="#59a14f">
+              <bucket>"INTERAGCY"</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_881C521CEDE0A3ECC6E4908680662F82">
+            <properties context="">
+              <relation connection="hyper.710f640cbf65b9443de51758" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="K-Means Cluster Profiles (k=6)" inline="true" name="federated.5a190c8c78ac0a8317683431" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="cluster_profiles" name="hyper.1418d34433b071ec3506cc39">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/cluster_profiles.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.1418d34433b071ec3506cc39" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>cluster_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cluster_id]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>cluster_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fire_count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_lat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_lat]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_lat</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_lon</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_lon]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_lon</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_acres</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>total_acres</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_acres]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>total_acres</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>mean_doy</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_doy]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>mean_doy</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>large_fire_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[large_fire_count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>large_fire_count</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_4DD5E3C679A901A61C487CC0E27A051E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[cluster_id]" role="dimension" type="nominal" caption="Cluster ID" />
+      <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+      <column datatype="real" name="[mean_lat]" role="measure" type="quantitative" caption="Mean Latitude" aggregation="Avg" />
+      <column datatype="real" name="[mean_lon]" role="measure" type="quantitative" caption="Mean Longitude" aggregation="Avg" />
+      <column datatype="real" name="[mean_acres]" role="measure" type="quantitative" caption="Mean Acres" aggregation="Avg" />
+      <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+      <column datatype="real" name="[mean_doy]" role="measure" type="quantitative" caption="Mean Day of Year" aggregation="Avg" />
+      <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_4DD5E3C679A901A61C487CC0E27A051E]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:cluster_id:nk]" type="palette">
+            <map to="#4e79a7">
+              <bucket>0</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>1</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>2</bucket>
+            </map>
+            <map to="#76b7b2">
+              <bucket>3</bucket>
+            </map>
+            <map to="#59a14f">
+              <bucket>4</bucket>
+            </map>
+            <map to="#edc948">
+              <bucket>5</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_4DD5E3C679A901A61C487CC0E27A051E">
+            <properties context="">
+              <relation connection="hyper.1418d34433b071ec3506cc39" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="Geo-Referenced Sample &amp; Clusters (100k)" inline="true" name="federated.faee46dcc6d7efaaaf710e15" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="geo_sample_clusters" name="hyper.57903e1eeeebdf76972ffa97">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/geo_sample_clusters.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.57903e1eeeebdf76972ffa97" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>FOD_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FOD_ID]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FOD_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIRE_YEAR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FIRE_YEAR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_YEAR</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>STATE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STATE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>STATE</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>COUNTY</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[COUNTY]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>COUNTY</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>STAT_CAUSE_DESCR</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[STAT_CAUSE_DESCR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>STAT_CAUSE_DESCR</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIRE_SIZE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[FIRE_SIZE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_SIZE</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>FIRE_SIZE_CLASS</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[FIRE_SIZE_CLASS]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>FIRE_SIZE_CLASS</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>IS_LARGE_FIRE</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[IS_LARGE_FIRE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>IS_LARGE_FIRE</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>OWNER_DESCR</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OWNER_DESCR]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>OWNER_DESCR</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>SEASON</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SEASON]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>SEASON</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>LATITUDE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LATITUDE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>LATITUDE</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>LONGITUDE</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LONGITUDE]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>LONGITUDE</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>CONTAINMENT_DAYS</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CONTAINMENT_DAYS]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>CONTAINMENT_DAYS</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>cluster_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cluster_id]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>cluster_id</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_7FF07AB3341AF493C12C320027B47D19]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="integer" name="[FOD_ID]" role="dimension" type="nominal" caption="FOD ID" />
+      <column datatype="integer" name="[FIRE_YEAR]" role="dimension" type="ordinal" caption="Fire Year" />
+      <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+      <column datatype="string" name="[COUNTY]" role="dimension" type="nominal" caption="County" />
+      <column datatype="string" name="[STAT_CAUSE_DESCR]" role="dimension" type="nominal" caption="Wildfire Cause" />
+      <column datatype="real" name="[FIRE_SIZE]" role="measure" type="quantitative" caption="Fire Size (Acres)" />
+      <column datatype="string" name="[FIRE_SIZE_CLASS]" role="dimension" type="nominal" caption="Fire Size Class" />
+      <column datatype="integer" name="[IS_LARGE_FIRE]" role="dimension" type="nominal" caption="Is Large Fire" />
+      <column datatype="string" name="[OWNER_DESCR]" role="dimension" type="nominal" caption="Land Owner" />
+      <column datatype="string" name="[SEASON]" role="dimension" type="nominal" caption="Season" />
+      <column datatype="real" name="[LATITUDE]" role="measure" type="quantitative" caption="Latitude" semantic-role="[Geographical].[Latitude]" aggregation="Avg" />
+      <column datatype="real" name="[LONGITUDE]" role="measure" type="quantitative" caption="Longitude" semantic-role="[Geographical].[Longitude]" aggregation="Avg" />
+      <column datatype="real" name="[CONTAINMENT_DAYS]" role="measure" type="quantitative" caption="Containment Days" aggregation="Avg" />
+      <column datatype="integer" name="[cluster_id]" role="dimension" type="nominal" caption="Cluster ID" />
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_7FF07AB3341AF493C12C320027B47D19]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:cluster_id:nk]" type="palette">
+            <map to="#4e79a7">
+              <bucket>0</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>1</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>2</bucket>
+            </map>
+            <map to="#76b7b2">
+              <bucket>3</bucket>
+            </map>
+            <map to="#59a14f">
+              <bucket>4</bucket>
+            </map>
+            <map to="#edc948">
+              <bucket>5</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;United States&quot;" />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_7FF07AB3341AF493C12C320027B47D19">
+            <properties context="">
+              <relation connection="hyper.57903e1eeeebdf76972ffa97" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+    <datasource caption="PySpark MLlib Model Benchmarks" inline="true" name="federated.9157662cb76fa09141291071" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="model_metrics" name="hyper.c444f18cffbcf58a1f135ef3">
+            <connection access_mode="readonly" class="hyper" dbname="hyper/model_metrics.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" username="tableau_internal_user" />
+          </named-connection>
+        </named-connections>
+        <relation connection="hyper.c444f18cffbcf58a1f135ef3" name="Extract" table="[Extract].[Extract]" type="table" />
+        <metadata-records>
+          <metadata-record class="column">
+            <remote-name>task</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[task]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>task</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>target</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[target]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>target</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>model</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[model]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>model</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>primary_metric_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[primary_metric_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>primary_metric_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>primary_metric</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[primary_metric]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>primary_metric</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>secondary_metric_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[secondary_metric_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>secondary_metric_name</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>secondary_metric</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[secondary_metric]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>secondary_metric</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>extra_metric_1</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[extra_metric_1]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>extra_metric_1</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>extra_metric_2</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[extra_metric_2]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>extra_metric_2</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>train_seconds</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[train_seconds]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>train_seconds</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Extract_6D5AEC365F6AD9E378B4DC6188602F63]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[task]" role="dimension" type="nominal" caption="ML Task" />
+      <column datatype="string" name="[target]" role="dimension" type="nominal" caption="Target Variable" />
+      <column datatype="string" name="[model]" role="dimension" type="nominal" caption="Model" />
+      <column datatype="string" name="[primary_metric_name]" role="dimension" type="nominal" caption="Primary Metric Name" />
+      <column datatype="real" name="[primary_metric]" role="measure" type="quantitative" caption="Primary Metric" aggregation="Avg" />
+      <column datatype="string" name="[secondary_metric_name]" role="dimension" type="nominal" caption="Secondary Metric Name" />
+      <column datatype="real" name="[secondary_metric]" role="measure" type="quantitative" caption="Secondary Metric" aggregation="Avg" />
+      <column datatype="string" name="[extra_metric_1]" role="dimension" type="nominal" caption="Extra Metric 1" />
+      <column datatype="string" name="[extra_metric_2]" role="dimension" type="nominal" caption="Extra Metric 2" />
+      <column datatype="real" name="[train_seconds]" role="measure" type="quantitative" caption="Train Time (s)" aggregation="Avg" />
+      <column caption="Task &amp; Model" datatype="string" name="[Calculation_TaskModel]" role="dimension" type="nominal">
+        <calculation class="tableau" formula="[task] + &quot; | &quot; + [model]" />
+      </column>
+      <column caption="Extract" datatype="table" name="[__tableau_internal_object_id__].[Extract_6D5AEC365F6AD9E378B4DC6188602F63]" role="measure" type="quantitative" />
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <object-graph>
+        <objects>
+          <object caption="Extract" id="Extract_6D5AEC365F6AD9E378B4DC6188602F63">
+            <properties context="">
+              <relation connection="hyper.c444f18cffbcf58a1f135ef3" name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+        <relationships />
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name="Tableau" />
+  </mapsources>
+  <worksheets>
+    <worksheet name="US Wildfire Map (States)">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">US Wildfire Burned Acres by State (1992–2015)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="US State Wildfire Summary" name="federated.68f10590f9046ce7bbcdb7dd" />
+          </datasources>
+          <mapsources>
+            <mapsource name="Tableau" />
+          </mapsources>
+          <datasource-dependencies datasource="federated.68f10590f9046ce7bbcdb7dd">
+            <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+            <column-instance column="[STATE]" derivation="None" name="[none:STATE:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+            <column-instance column="[large_fire_count]" derivation="Sum" name="[sum:large_fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="map">
+            <format attr="washout" value="0.65" />
+          </style-rule>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[federated.68f10590f9046ce7bbcdb7dd].[Longitude (generated)]" field-type="quantitative" max="-7200000" min="-14500000" projection="EPSG:3857" range-type="fixed" scope="cols" type="space" />
+            <encoding attr="space" class="0" field="[federated.68f10590f9046ce7bbcdb7dd].[Latitude (generated)]" field-type="quantitative" max="9800000" min="2600000" projection="EPSG:3857" range-type="fixed" scope="rows" type="space" />
+          </style-rule>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" palette="orange_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Circle" />
+            <encodings>
+              <color column="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" />
+              <size column="[federated.68f10590f9046ce7bbcdb7dd].[sum:fire_count:qk]" />
+              <lod column="[federated.68f10590f9046ce7bbcdb7dd].[none:STATE:nk]" />
+              <tooltip column="[federated.68f10590f9046ce7bbcdb7dd].[sum:large_fire_count:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.68f10590f9046ce7bbcdb7dd].[Latitude (generated)]</rows>
+        <cols>[federated.68f10590f9046ce7bbcdb7dd].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid="{546E5321-F787-5805-BADA-0ADA6E133DD4}" />
+    </worksheet>
+    <worksheet name="Top States by Burned Acres">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">State Ranking by Total Burned Acres</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="US State Wildfire Summary" name="federated.68f10590f9046ce7bbcdb7dd" />
+          </datasources>
+          <datasource-dependencies datasource="federated.68f10590f9046ce7bbcdb7dd">
+            <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+            <column-instance column="[STATE]" derivation="None" name="[none:STATE:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.68f10590f9046ce7bbcdb7dd].[none:STATE:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" shelf="rows" />
+          </shelf-sorts>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" palette="orange_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" />
+              <text column="[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]" />
+              <tooltip column="[federated.68f10590f9046ce7bbcdb7dd].[sum:fire_count:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.68f10590f9046ce7bbcdb7dd].[none:STATE:nk]</rows>
+        <cols>[federated.68f10590f9046ce7bbcdb7dd].[sum:total_acres:qk]</cols>
+      </table>
+      <simple-id uuid="{F1F8B1DE-B983-504B-AB68-0AC51C6ED15F}" />
+    </worksheet>
+    <worksheet name="Annual Acres Burned">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Annual Burned Acres Across US (1992–2015)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Annual Wildfire Trends (1992-2015)" name="federated.adecc8a2d2b11ee46e0f9960" />
+          </datasources>
+          <datasource-dependencies datasource="federated.adecc8a2d2b11ee46e0f9960">
+            <column datatype="integer" name="[FIRE_YEAR]" role="dimension" type="ordinal" caption="Fire Year" />
+            <column-instance column="[FIRE_YEAR]" derivation="None" name="[none:FIRE_YEAR:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <tooltip column="[federated.adecc8a2d2b11ee46e0f9960].[sum:fire_count:qk]" />
+            </encodings>
+            <trendline enable-confidence-bands="false" enable-instant-analytics="true" enabled="true" exclude-color="false" exclude-intercept="false" fit="linear" />
+          </pane>
+        </panes>
+        <rows>[federated.adecc8a2d2b11ee46e0f9960].[sum:total_acres:qk]</rows>
+        <cols>[federated.adecc8a2d2b11ee46e0f9960].[none:FIRE_YEAR:qk]</cols>
+      </table>
+      <simple-id uuid="{4FE4D50A-242F-5AAB-A518-090793B1CC77}" />
+    </worksheet>
+    <worksheet name="Annual Fire Count">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Annual Wildfire Incident Count (Peak in 2006)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Annual Wildfire Trends (1992-2015)" name="federated.adecc8a2d2b11ee46e0f9960" />
+          </datasources>
+          <datasource-dependencies datasource="federated.adecc8a2d2b11ee46e0f9960">
+            <column datatype="integer" name="[FIRE_YEAR]" role="dimension" type="ordinal" caption="Fire Year" />
+            <column-instance column="[FIRE_YEAR]" derivation="None" name="[none:FIRE_YEAR:ok]" pivot="key" type="ordinal" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[large_fire_count]" role="measure" type="quantitative" caption="Large Fires (&gt;=300 ac)" />
+            <column-instance column="[large_fire_count]" derivation="Sum" name="[sum:large_fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.adecc8a2d2b11ee46e0f9960].[sum:large_fire_count:qk]" palette="red_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.adecc8a2d2b11ee46e0f9960].[sum:large_fire_count:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.adecc8a2d2b11ee46e0f9960].[sum:fire_count:qk]</rows>
+        <cols>[federated.adecc8a2d2b11ee46e0f9960].[none:FIRE_YEAR:ok]</cols>
+      </table>
+      <simple-id uuid="{CD2317EA-A723-5968-9B7D-E73948995656}" />
+    </worksheet>
+    <worksheet name="County Burned Hotspots">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">County-Level Wildfire Hotspots (2,798 Counties)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="US County Wildfire Hotspots" name="federated.f3057999a1e121ba4161307d" />
+          </datasources>
+          <mapsources>
+            <mapsource name="Tableau" />
+          </mapsources>
+          <datasource-dependencies datasource="federated.f3057999a1e121ba4161307d">
+            <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+            <column-instance column="[STATE]" derivation="None" name="[none:STATE:nk]" pivot="key" type="nominal" />
+            <column datatype="string" name="[FIPS_NAME]" role="dimension" type="nominal" caption="County Name" />
+            <column-instance column="[FIPS_NAME]" derivation="None" name="[none:FIPS_NAME:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[centroid_lat]" role="measure" type="quantitative" caption="Centroid Latitude" semantic-role="[Geographical].[Latitude]" />
+            <column-instance column="[centroid_lat]" derivation="Avg" name="[avg:centroid_lat:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[centroid_lon]" role="measure" type="quantitative" caption="Centroid Longitude" semantic-role="[Geographical].[Longitude]" />
+            <column-instance column="[centroid_lon]" derivation="Avg" name="[avg:centroid_lon:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="map">
+            <format attr="washout" value="0.65" />
+          </style-rule>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[federated.f3057999a1e121ba4161307d].[Longitude (generated)]" field-type="quantitative" max="-7200000" min="-14500000" projection="EPSG:3857" range-type="fixed" scope="cols" type="space" />
+            <encoding attr="space" class="0" field="[federated.f3057999a1e121ba4161307d].[Latitude (generated)]" field-type="quantitative" max="9800000" min="2600000" projection="EPSG:3857" range-type="fixed" scope="rows" type="space" />
+          </style-rule>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.f3057999a1e121ba4161307d].[sum:total_acres:qk]" palette="orange_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Circle" />
+            <encodings>
+              <color column="[federated.f3057999a1e121ba4161307d].[sum:total_acres:qk]" />
+              <size column="[federated.f3057999a1e121ba4161307d].[sum:total_acres:qk]" />
+              <lod column="[federated.f3057999a1e121ba4161307d].[none:STATE:nk]" />
+              <lod column="[federated.f3057999a1e121ba4161307d].[none:FIPS_NAME:nk]" />
+              <tooltip column="[federated.f3057999a1e121ba4161307d].[sum:fire_count:qk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.f3057999a1e121ba4161307d].[avg:centroid_lat:qk]</rows>
+        <cols>[federated.f3057999a1e121ba4161307d].[avg:centroid_lon:qk]</cols>
+      </table>
+      <simple-id uuid="{28CE3812-8B7B-5510-828C-ED7CACD004C8}" />
+    </worksheet>
+    <worksheet name="Causes by Burned Acres">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Statistical Wildfire Causes by Burned Acres</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Seasonal, Cause &amp; Ownership Matrix" name="federated.a3f50b084812267b049b5626" />
+          </datasources>
+          <datasource-dependencies datasource="federated.a3f50b084812267b049b5626">
+            <column datatype="string" name="[STAT_CAUSE_DESCR]" role="dimension" type="nominal" caption="Wildfire Cause" />
+            <column-instance column="[STAT_CAUSE_DESCR]" derivation="None" name="[none:STAT_CAUSE_DESCR:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.a3f50b084812267b049b5626].[none:STAT_CAUSE_DESCR:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]" shelf="rows" />
+          </shelf-sorts>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.a3f50b084812267b049b5626].[sum:fire_count:qk]" palette="blue_teal_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.a3f50b084812267b049b5626].[sum:fire_count:qk]" />
+              <text column="[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.a3f50b084812267b049b5626].[none:STAT_CAUSE_DESCR:nk]</rows>
+        <cols>[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]</cols>
+      </table>
+      <simple-id uuid="{2C493179-1E62-5729-AE26-E3D8293E010C}" />
+    </worksheet>
+    <worksheet name="Cause by Season Heatmap">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Seasonal Wildfire Count Matrix by Cause</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Seasonal, Cause &amp; Ownership Matrix" name="federated.a3f50b084812267b049b5626" />
+          </datasources>
+          <datasource-dependencies datasource="federated.a3f50b084812267b049b5626">
+            <column datatype="string" name="[SEASON]" role="dimension" type="nominal" caption="Season" />
+            <column-instance column="[SEASON]" derivation="None" name="[none:SEASON:nk]" pivot="key" type="nominal" />
+            <column datatype="string" name="[STAT_CAUSE_DESCR]" role="dimension" type="nominal" caption="Wildfire Cause" />
+            <column-instance column="[STAT_CAUSE_DESCR]" derivation="None" name="[none:STAT_CAUSE_DESCR:nk]" pivot="key" type="nominal" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.a3f50b084812267b049b5626].[sum:fire_count:qk]" palette="orange_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Square" />
+            <encodings>
+              <color column="[federated.a3f50b084812267b049b5626].[sum:fire_count:qk]" />
+              <text column="[federated.a3f50b084812267b049b5626].[sum:fire_count:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.a3f50b084812267b049b5626].[none:STAT_CAUSE_DESCR:nk]</rows>
+        <cols>[federated.a3f50b084812267b049b5626].[none:SEASON:nk]</cols>
+      </table>
+      <simple-id uuid="{FBE48BED-BC3E-5601-AF8D-579598490CAF}" />
+    </worksheet>
+    <worksheet name="Ownership &amp; Size Class Matrix">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Burned Acres by Land Ownership &amp; Size Class (A–G)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Seasonal, Cause &amp; Ownership Matrix" name="federated.a3f50b084812267b049b5626" />
+          </datasources>
+          <datasource-dependencies datasource="federated.a3f50b084812267b049b5626">
+            <column datatype="string" name="[OWNER_DESCR]" role="dimension" type="nominal" caption="Land Owner" />
+            <column-instance column="[OWNER_DESCR]" derivation="None" name="[none:OWNER_DESCR:nk]" pivot="key" type="nominal" />
+            <column datatype="string" name="[FIRE_SIZE_CLASS]" role="dimension" type="nominal" caption="Fire Size Class" />
+            <column-instance column="[FIRE_SIZE_CLASS]" derivation="None" name="[none:FIRE_SIZE_CLASS:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="mark">
+            <encoding attr="color" field="[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]" palette="red_gold_10_0" type="interpolated" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Square" />
+            <encodings>
+              <color column="[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]" />
+              <text column="[federated.a3f50b084812267b049b5626].[sum:total_acres:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.a3f50b084812267b049b5626].[none:OWNER_DESCR:nk]</rows>
+        <cols>[federated.a3f50b084812267b049b5626].[none:FIRE_SIZE_CLASS:nk]</cols>
+      </table>
+      <simple-id uuid="{E61907E4-6EBF-5507-8ACE-83573ED256EC}" />
+    </worksheet>
+    <worksheet name="Reporting Agency Breakdown">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Total Acres by Reporting Agency &amp; Source System</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Reporting Agency Summary" name="federated.b7f3e3d95f2b681a8806b91a" />
+          </datasources>
+          <datasource-dependencies datasource="federated.b7f3e3d95f2b681a8806b91a">
+            <column datatype="string" name="[NWCG_REPORTING_AGENCY]" role="dimension" type="nominal" caption="Reporting Agency" />
+            <column-instance column="[NWCG_REPORTING_AGENCY]" derivation="None" name="[none:NWCG_REPORTING_AGENCY:nk]" pivot="key" type="nominal" />
+            <column datatype="string" name="[SOURCE_SYSTEM_TYPE]" role="dimension" type="nominal" caption="Source System Type" />
+            <column-instance column="[SOURCE_SYSTEM_TYPE]" derivation="None" name="[none:SOURCE_SYSTEM_TYPE:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.b7f3e3d95f2b681a8806b91a].[none:NWCG_REPORTING_AGENCY:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.b7f3e3d95f2b681a8806b91a].[sum:total_acres:qk]" shelf="rows" />
+          </shelf-sorts>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.b7f3e3d95f2b681a8806b91a].[none:SOURCE_SYSTEM_TYPE:nk]" />
+              <text column="[federated.b7f3e3d95f2b681a8806b91a].[sum:total_acres:qk]" />
+              <tooltip column="[federated.b7f3e3d95f2b681a8806b91a].[sum:fire_count:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.b7f3e3d95f2b681a8806b91a].[none:NWCG_REPORTING_AGENCY:nk]</rows>
+        <cols>[federated.b7f3e3d95f2b681a8806b91a].[sum:total_acres:qk]</cols>
+      </table>
+      <simple-id uuid="{5D172C44-3406-5C94-A730-3D26368FD165}" />
+    </worksheet>
+    <worksheet name="K-Means Regimes Map (k=6)">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">K-Means Wildfire Regimes Spatial Distribution (100k Sample)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Geo-Referenced Sample &amp; Clusters (100k)" name="federated.faee46dcc6d7efaaaf710e15" />
+          </datasources>
+          <mapsources>
+            <mapsource name="Tableau" />
+          </mapsources>
+          <datasource-dependencies datasource="federated.faee46dcc6d7efaaaf710e15">
+            <column datatype="real" name="[LATITUDE]" role="measure" type="quantitative" caption="Latitude" semantic-role="[Geographical].[Latitude]" />
+            <column-instance column="[LATITUDE]" derivation="Avg" name="[avg:LATITUDE:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[LONGITUDE]" role="measure" type="quantitative" caption="Longitude" semantic-role="[Geographical].[Longitude]" />
+            <column-instance column="[LONGITUDE]" derivation="Avg" name="[avg:LONGITUDE:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[cluster_id]" role="dimension" type="nominal" caption="Cluster ID" />
+            <column-instance column="[cluster_id]" derivation="None" name="[none:cluster_id:nk]" pivot="key" type="nominal" />
+            <column datatype="integer" name="[FOD_ID]" role="dimension" type="nominal" caption="FOD ID" />
+            <column-instance column="[FOD_ID]" derivation="None" name="[none:FOD_ID:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[FIRE_SIZE]" role="measure" type="quantitative" caption="Fire Size (Acres)" />
+            <column-instance column="[FIRE_SIZE]" derivation="Sum" name="[sum:FIRE_SIZE:qk]" pivot="key" type="quantitative" />
+            <column datatype="string" name="[STATE]" role="dimension" type="nominal" caption="State" semantic-role="[State].[Name]" />
+            <column-instance column="[STATE]" derivation="Attribute" name="[attr:STATE:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="map">
+            <format attr="washout" value="0.65" />
+          </style-rule>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[federated.faee46dcc6d7efaaaf710e15].[Longitude (generated)]" field-type="quantitative" max="-7200000" min="-14500000" projection="EPSG:3857" range-type="fixed" scope="cols" type="space" />
+            <encoding attr="space" class="0" field="[federated.faee46dcc6d7efaaaf710e15].[Latitude (generated)]" field-type="quantitative" max="9800000" min="2600000" projection="EPSG:3857" range-type="fixed" scope="rows" type="space" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Circle" />
+            <encodings>
+              <color column="[federated.faee46dcc6d7efaaaf710e15].[none:cluster_id:nk]" />
+              <lod column="[federated.faee46dcc6d7efaaaf710e15].[none:FOD_ID:nk]" />
+              <tooltip column="[federated.faee46dcc6d7efaaaf710e15].[attr:STATE:nk]" />
+              <tooltip column="[federated.faee46dcc6d7efaaaf710e15].[sum:FIRE_SIZE:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="size" value="0.22" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.faee46dcc6d7efaaaf710e15].[avg:LATITUDE:qk]</rows>
+        <cols>[federated.faee46dcc6d7efaaaf710e15].[avg:LONGITUDE:qk]</cols>
+      </table>
+      <simple-id uuid="{1BD79F6F-CA08-5ECD-9E1B-3826121A4C84}" />
+    </worksheet>
+    <worksheet name="Cluster Profiles (k=6)">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">Burned Acres by K-Means Cluster (Cluster 0 = 97.1% of Acres)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="K-Means Cluster Profiles (k=6)" name="federated.5a190c8c78ac0a8317683431" />
+          </datasources>
+          <datasource-dependencies datasource="federated.5a190c8c78ac0a8317683431">
+            <column datatype="integer" name="[cluster_id]" role="dimension" type="nominal" caption="Cluster ID" />
+            <column-instance column="[cluster_id]" derivation="None" name="[none:cluster_id:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[total_acres]" role="measure" type="quantitative" caption="Total Acres Burned" default-format="#,##0" />
+            <column-instance column="[total_acres]" derivation="Sum" name="[sum:total_acres:qk]" pivot="key" type="quantitative" />
+            <column datatype="integer" name="[fire_count]" role="measure" type="quantitative" caption="Fire Count" />
+            <column-instance column="[fire_count]" derivation="Sum" name="[sum:fire_count:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[mean_acres]" role="measure" type="quantitative" caption="Mean Acres" />
+            <column-instance column="[mean_acres]" derivation="Avg" name="[avg:mean_acres:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.5a190c8c78ac0a8317683431].[none:cluster_id:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.5a190c8c78ac0a8317683431].[sum:total_acres:qk]" shelf="rows" />
+          </shelf-sorts>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.5a190c8c78ac0a8317683431].[none:cluster_id:nk]" />
+              <text column="[federated.5a190c8c78ac0a8317683431].[sum:total_acres:qk]" />
+              <tooltip column="[federated.5a190c8c78ac0a8317683431].[sum:fire_count:qk]" />
+              <tooltip column="[federated.5a190c8c78ac0a8317683431].[avg:mean_acres:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.5a190c8c78ac0a8317683431].[none:cluster_id:nk]</rows>
+        <cols>[federated.5a190c8c78ac0a8317683431].[sum:total_acres:qk]</cols>
+      </table>
+      <simple-id uuid="{2E96985A-AD1B-5850-8786-124A8AF8151B}" />
+    </worksheet>
+    <worksheet name="MLlib Model Benchmarks">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="0" fontcolor="#111111" fontsize="11">PySpark MLlib Evaluation Across Classification, Regression &amp; Clustering</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="PySpark MLlib Model Benchmarks" name="federated.9157662cb76fa09141291071" />
+          </datasources>
+          <datasource-dependencies datasource="federated.9157662cb76fa09141291071">
+            <column datatype="string" name="[task]" role="dimension" type="nominal" caption="ML Task" />
+            <column-instance column="[task]" derivation="None" name="[none:task:nk]" pivot="key" type="nominal" />
+            <column datatype="string" name="[model]" role="dimension" type="nominal" caption="Model" />
+            <column-instance column="[model]" derivation="None" name="[none:model:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[primary_metric]" role="measure" type="quantitative" caption="Primary Metric" />
+            <column-instance column="[primary_metric]" derivation="Avg" name="[avg:primary_metric:qk]" pivot="key" type="quantitative" />
+            <column datatype="string" name="[primary_metric_name]" role="dimension" type="nominal" caption="Primary Metric Name" />
+            <column-instance column="[primary_metric_name]" derivation="Attribute" name="[attr:primary_metric_name:nk]" pivot="key" type="nominal" />
+            <column datatype="real" name="[secondary_metric]" role="measure" type="quantitative" caption="Secondary Metric" />
+            <column-instance column="[secondary_metric]" derivation="Avg" name="[avg:secondary_metric:qk]" pivot="key" type="quantitative" />
+            <column datatype="real" name="[train_seconds]" role="measure" type="quantitative" caption="Train Time (s)" />
+            <column-instance column="[train_seconds]" derivation="Avg" name="[avg:train_seconds:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <aggregation value="true" />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.9157662cb76fa09141291071].[none:task:nk]" />
+              <text column="[federated.9157662cb76fa09141291071].[avg:primary_metric:qk]" />
+              <tooltip column="[federated.9157662cb76fa09141291071].[attr:primary_metric_name:nk]" />
+              <tooltip column="[federated.9157662cb76fa09141291071].[avg:secondary_metric:qk]" />
+              <tooltip column="[federated.9157662cb76fa09141291071].[avg:train_seconds:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.9157662cb76fa09141291071].[none:task:nk] / [federated.9157662cb76fa09141291071].[none:model:nk])</rows>
+        <cols>[federated.9157662cb76fa09141291071].[avg:primary_metric:qk]</cols>
+      </table>
+      <simple-id uuid="{05DEEA48-B98A-5F54-8AEE-831B81C3D1E8}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder="true" name="1. Spatiotemporal Overview">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#111111" fontsize="15">US WILDFIRES (1992–2015) | SPATIOTEMPORAL OVERVIEW (1.88M RECORDS, 140.1M ACRES)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode="automatic" />
+      <zones>
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="98000" id="2" param="vert" type-v2="layout-flow" w="98400" x="800" y="1000">
+            <zone h="5000" id="3" type-v2="title" w="98400" x="800" y="1000" />
+            <zone h="89000" id="4" type-v2="layout-basic" w="98400" x="800" y="6000">
+              <zone h="44500" id="10" name="US Wildfire Map (States)" w="49200" x="800" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="11" name="Top States by Burned Acres" w="49200" x="50000" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="12" name="Annual Acres Burned" w="49200" x="800" y="50500">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="13" name="Annual Fire Count" w="49200" x="50000" y="50500">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h="4000" id="99" type-v2="text" w="98400" x="800" y="95000">
+              <formatted-text>
+                <run fontsize="9" fontcolor="#333333">Source: 1.88 Million US Wildfires (FPA FOD, USDA Forest Service DOI 10.2737/RDS-2013-0009.4), processed in Apache PySpark 4.3.0.</run>
+              </formatted-text>
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{0C4B8D6E-ADD4-5F54-B0C2-C9258AEB86A0}" />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder="true" name="2. Causes &amp; Jurisdiction">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#111111" fontsize="15">US WILDFIRES | IGNITION CAUSES, SEASONALITY, LAND OWNERSHIP &amp; REPORTING AGENCIES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode="automatic" />
+      <zones>
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="98000" id="2" param="vert" type-v2="layout-flow" w="98400" x="800" y="1000">
+            <zone h="5000" id="3" type-v2="title" w="98400" x="800" y="1000" />
+            <zone h="89000" id="4" type-v2="layout-basic" w="98400" x="800" y="6000">
+              <zone h="44500" id="10" name="Causes by Burned Acres" w="49200" x="800" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="11" name="Cause by Season Heatmap" w="49200" x="50000" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="12" name="Ownership &amp; Size Class Matrix" w="49200" x="800" y="50500">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="44500" id="13" name="Reporting Agency Breakdown" w="49200" x="50000" y="50500">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h="4000" id="99" type-v2="text" w="98400" x="800" y="95000">
+              <formatted-text>
+                <run fontsize="9" fontcolor="#333333">Source: FPA FOD Fires table (38/39 columns retained), aggregated in Spark SQL and visualized exclusively in Tableau Public 2026.3.</run>
+              </formatted-text>
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{178072B7-F663-5946-B66E-B07C1BD29FA0}" />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder="true" name="3. MLlib Regimes &amp; Models">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#111111" fontsize="15">PYSPARK MLLIB | K-MEANS WILDFIRE REGIMES (k=6) &amp; PREDICTIVE MODEL BENCHMARKS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode="automatic" />
+      <zones>
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="98000" id="2" param="vert" type-v2="layout-flow" w="98400" x="800" y="1000">
+            <zone h="5000" id="3" type-v2="title" w="98400" x="800" y="1000" />
+            <zone h="89000" id="4" type-v2="layout-basic" w="98400" x="800" y="6000">
+              <zone h="46000" id="10" name="K-Means Regimes Map (k=6)" w="49200" x="800" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="46000" id="11" name="Cluster Profiles (k=6)" w="49200" x="50000" y="6000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+              <zone h="43000" id="12" name="MLlib Model Benchmarks" w="98400" x="800" y="52000">
+                <zone-style>
+                  <format attr="border-color" value="#d0d0d0" />
+                  <format attr="border-style" value="solid" />
+                  <format attr="border-width" value="1" />
+                  <format attr="margin" value="4" />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h="4000" id="99" type-v2="text" w="98400" x="800" y="95000">
+              <formatted-text>
+                <run fontsize="9" fontcolor="#333333">Note: Cluster 0 (151,751 fires; 8.1%) accounts for 136.00M acres (97.1% of burned area). GBT achieved top AUC (0.8259) and lowest RMSE (1.2201).</run>
+              </formatted-text>
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{98B7C20A-7D4A-53AD-BDAE-A006C667D43B}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="worksheet" name="US Wildfire Map (States)">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{0DB589A5-2D9D-5448-852C-CAE8C3C76822}" />
+    </window>
+    <window class="worksheet" name="Top States by Burned Acres">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{576E721A-726F-5BA1-A662-612086970853}" />
+    </window>
+    <window class="worksheet" name="Annual Acres Burned">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{34CB2B76-33D2-534B-BE6B-2AD136B3D9E1}" />
+    </window>
+    <window class="worksheet" name="Annual Fire Count">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{1318476D-7AAF-509A-BB10-7532B19027B1}" />
+    </window>
+    <window class="worksheet" name="County Burned Hotspots">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{2604C501-DF88-5E24-92CA-4584748D8B8C}" />
+    </window>
+    <window class="worksheet" name="Causes by Burned Acres">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{FA2CA9E4-2626-592E-B5A2-21A4CBCB763C}" />
+    </window>
+    <window class="worksheet" name="Cause by Season Heatmap">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{F653CBE6-E929-59AB-88A1-65ED21542B8C}" />
+    </window>
+    <window class="worksheet" name="Ownership &amp; Size Class Matrix">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{199D71F1-424E-55B3-9317-CC9538DC89DA}" />
+    </window>
+    <window class="worksheet" name="Reporting Agency Breakdown">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{6C148528-934F-5626-A953-099AE06840B8}" />
+    </window>
+    <window class="worksheet" name="K-Means Regimes Map (k=6)">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{4CCEB446-7FFC-5667-89A9-D073EC929F92}" />
+    </window>
+    <window class="worksheet" name="Cluster Profiles (k=6)">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{A0ACE1BB-EB52-53D5-A73F-331458195089}" />
+    </window>
+    <window class="worksheet" name="MLlib Model Benchmarks">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{56F9C679-394F-5ED4-8C8C-EFA24BEC1448}" />
+    </window>
+    <window class="dashboard" name="1. Spatiotemporal Overview" maximized="true">
+      <viewpoints>
+        <viewpoint name="US Wildfire Map (States)">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Top States by Burned Acres" />
+        <viewpoint name="Annual Acres Burned">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Annual Fire Count">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{BB3953D6-3A16-5D90-9023-9ED5BB614C9A}" />
+    </window>
+    <window class="dashboard" name="2. Causes &amp; Jurisdiction">
+      <viewpoints>
+        <viewpoint name="Causes by Burned Acres">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Cause by Season Heatmap">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Ownership &amp; Size Class Matrix">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Reporting Agency Breakdown">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{F73A16DA-ACBB-5C3F-ADB9-5A30A1F6580A}" />
+    </window>
+    <window class="dashboard" name="3. MLlib Regimes &amp; Models">
+      <viewpoints>
+        <viewpoint name="K-Means Regimes Map (k=6)">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Cluster Profiles (k=6)">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="MLlib Model Benchmarks">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{4D8D085D-CB78-504E-B022-4035D9B5F8AE}" />
+    </window>
+  </windows>
+</workbook>

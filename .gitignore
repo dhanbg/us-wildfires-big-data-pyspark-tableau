@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.kombai/
+hyperd.log
+data/
+jars/
+*.sqlite
+*.zip
+output/tableau/hyper/
+output/tableau/_test_*
+output/figures/repro_*.png
+Dhan_Bahadur_Gurung_260043*.docx
+Dhan_Bahadur_Gurung_260043*.pdf
+*.crc

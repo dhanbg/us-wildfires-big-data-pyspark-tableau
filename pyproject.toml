@@ -1,0 +1,13 @@
+[project]
+name = "big-data"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pygments>=2.21.0",
+    "pymupdf>=2.3",
+    "pyspark>=4.3.0",
+    "python-docx>=1.2.0",
+    "tableauhyperapi>=0.0.27579",
+]
